@@ -1,8 +1,8 @@
-# FixMate
+# FixxMate
 
 ## Overview
 
-FixMate is a comprehensive solution designed to streamline vehicle repair and maintenance processes. Whether you're a mechanic, a vehicle owner, or part of a fleet management team, FixMate provides tools to simplify and optimize your workflow.
+FixxMate is a comprehensive solution designed to streamline vehicle repair and maintenance processes. Whether you're a mechanic, a vehicle owner, or part of a fleet management team, FixMate provides tools to simplify and optimize your workflow.
 
 ## Features
 
@@ -19,7 +19,7 @@ FixMate is a comprehensive solution designed to streamline vehicle repair and ma
    ```
 2. Navigate to the project directory:
    ```bash
-   cd FixMate
+   cd FixxMate
    ```
 3. Install dependencies:
    ```bash
@@ -32,7 +32,7 @@ Start the application:
 
 ````bash
 npm start
-```# FixMate
+```# FixxMate
 
 Access the application at `http://localhost:3000`.
 
