@@ -15,7 +15,7 @@ FixMate is a comprehensive solution designed to streamline vehicle repair and ma
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/vanshaj932/FixMate
+   git clone https://github.com/dasrohit15/FixxMate
    ```
 2. Navigate to the project directory:
    ```bash
@@ -47,5 +47,5 @@ We welcome contributions! Please follow these steps:
 4. Submit a pull request.
 
 ## Contact
-For questions or support, please contact [karnvanshaj123@outlook.com](mailto:karnvanshaj123@outlook.com).
+For questions or support, please contact [dasrohit1636@gmail.com](mailto:dasrohit1636@gmail.com).
 ````
